@@ -1,0 +1,76 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: rgb(118, 59, 173);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+
+    gap: 30px;
+    align-items: center;
+    height: 100vh;
+}
+.inputs{
+    padding: 10px;
+    border-radius: 10px;
+    width: 300px;
+    height: 120px;
+    background-color: #fff;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+h2{
+    font-size: 32px;
+    text-transform: capitalize;
+}
+.data{
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    gap: 4px;
+}
+.data input{
+    padding: 4px ;
+    border: 1px solid rgb(118, 59, 173);
+    outline: none;
+    border-radius: 3px;
+
+}
+.data button{
+    background-color:  rgb(118, 59, 173);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 3px;
+}
+.list{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    align-items: flex-start;
+}
+
+.list .box{
+    background-color: #fff;
+    width:200px;
+    padding: 10px;
+    border-radius:10px ;
+}
+.list .box h2{
+    display: flex;
+    justify-content: center;
+    border-bottom: 1px solid gray;
+}
+.list .box .item{
+    background-color: rgb(118, 59, 173);
+    padding: 10px;
+    margin: 4px;
+    cursor: move;
+    color: #fff;
+}
